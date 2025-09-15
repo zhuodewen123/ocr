@@ -1,15 +1,15 @@
 # 1.项目结构
 ## 1).env
-环境配置文件 \n
+环境配置文件
 
 ## 2)requirements.txt
-项目所需依赖 \n
+项目所需依赖
 
 ## 3)python文件
-main.py             # 主启动类(FastAPI) \n
+main.py             # 主启动类(FastAPI)
 interface.py        # 接口 \n
-ocr.py              # 接口实现(业务) \n
-logger_config.py    # 全局日志配置 \n
+ocr.py              # 接口实现(业务)
+logger_config.py    # 全局日志配置
 
 
 
