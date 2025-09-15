@@ -23,7 +23,9 @@ sudo apt install -y python3.12
 python --version
 
 ## 2)安装 pip
+### [1]安装
 sudo apt install -y python3-pip
+### [2]验证安装
 pip --version
 
 ## 3)venv虚拟环境
