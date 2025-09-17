@@ -6,10 +6,10 @@
 项目所需依赖
 
 ## 3)python文件
-main.py             # 主启动类(FastAPI)
-interface.py        # 接口 \n
-ocr.py              # 接口实现(业务)
-logger_config.py    # 全局日志配置
+main.py             # 主启动类(FastAPI)  
+interface.py        # 接口  
+ocr.py              # 接口实现(业务)  
+logger_config.py    # 全局日志配置  
 
 
 
